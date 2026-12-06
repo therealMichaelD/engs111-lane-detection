@@ -40,6 +40,12 @@ The pipeline has two halves: per-frame **detection** finds lane evidence in one 
 <br clear="right">
 
 <p align="center">
+  <img src="media/clahe.png" alt="CLAHE: split into tiles, then equalize each" width="49%">
+  <img src="media/roi.png" alt="Trapezoidal region of interest" width="49%"><br>
+  <sub>Left: CLAHE equalizes tile by tile with a clip limit. Right: the trapezoidal region of interest, corners as fractions of frame width W and height H.</sub>
+</p>
+
+<p align="center">
   <img src="media/curve-fit.png" alt="Straight-line fit versus quadratic fit on the same Hough points" width="720"><br>
   <sub>Same Hough points: a straight fit (red) cuts across the bend, a quadratic (green) follows it.</sub>
 </p>
@@ -122,4 +128,4 @@ The full list is in the report.
 
 ---
 
-Michael Dang · [michaeldang.me](https://michaeldang.me) · [LinkedIn](https://www.linkedin.com/in/michaeldang)
+Michael Dang · [michaeldang.me](https://michaeldang.me) · [LinkedIn](https://www.linkedin.com/in/michaeldang1)
